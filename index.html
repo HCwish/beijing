@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>北京旅行 | Beijing Travel</title>
+    <link rel="preconnect" href="https://commons.wikimedia.org" />
+    <link rel="preconnect" href="https://upload.wikimedia.org" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark"></span>
+        <span>Beijing</span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="#gallery">影像</a>
+        <a href="#landmarks">景点</a>
+        <a href="#route">路线</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_-_view_from_Jingshan_(7879179658).jpg?width=2200"
+            alt=""
+          />
+        </div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Imperial Axis · City Walk · Culture</p>
+          <h1 id="hero-title">北京</h1>
+          <p class="hero-copy">
+            一座沿中轴线展开的城市：红墙、琉璃瓦、长城山脊、皇家园林与胡同烟火，在同一天里交替出现。
+          </p>
+          <div class="hero-actions" aria-label="快速入口">
+            <a class="primary-link" href="#landmarks">浏览景点</a>
+            <a class="secondary-link" href="#route">查看路线</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="北京旅行概览">
+        <div class="metric">
+          <strong>3-5 天</strong>
+          <span>经典停留</span>
+        </div>
+        <div class="metric">
+          <strong>中轴线</strong>
+          <span>城市骨架</span>
+        </div>
+        <div class="metric">
+          <strong>四季皆宜</strong>
+          <span>春秋最舒展</span>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <p class="eyebrow">Postcards</p>
+          <h2 id="gallery-title">第一眼北京</h2>
+        </div>
+        <div class="photo-grid">
+          <figure class="photo-tile large">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City%2C_Beijing.jpg?width=1600"
+              alt="故宫红墙与宫殿建筑"
+            />
+            <figcaption>
+              <span>故宫</span>
+              <small>宫城秩序</small>
+            </figcaption>
+          </figure>
+          <figure class="photo-tile tall">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wall_of_China_in_Beijing_(20572288804).jpg?width=1200"
+              alt="北京群山中的长城"
+            />
+            <figcaption>
+              <span>长城</span>
+              <small>山脊线</small>
+            </figcaption>
+          </figure>
+          <figure class="photo-tile">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Temple_Of_Heaven.jpg?width=1200"
+              alt="天坛祈年殿"
+            />
+            <figcaption>
+              <span>天坛</span>
+              <small>礼制与天空</small>
+            </figcaption>
+          </figure>
+          <figure class="photo-tile">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Summer_Palace%2C_Beijing%2C_China.jpg?width=1200"
+              alt="颐和园昆明湖与远景"
+            />
+            <figcaption>
+              <span>颐和园</span>
+              <small>湖光与山色</small>
+            </figcaption>
+          </figure>
+          <figure class="photo-tile wide">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Beijing_Shichahai.jpg?width=1400"
+              alt="什刹海水岸风景"
+            />
+            <figcaption>
+              <span>什刹海</span>
+              <small>胡同水岸</small>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="landmark-section" id="landmarks" aria-labelledby="landmark-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Landmarks</p>
+          <h2 id="landmark-title">景点介绍</h2>
+        </div>
+
+        <div class="landmark-shell">
+          <aside class="landmark-menu" aria-label="景点列表">
+            <button class="landmark-button is-active" type="button" data-place="forbidden" aria-pressed="true">
+              故宫博物院
+            </button>
+            <button class="landmark-button" type="button" data-place="greatwall" aria-pressed="false">
+              慕田峪长城
+            </button>
+            <button class="landmark-button" type="button" data-place="tiantan" aria-pressed="false">
+              天坛公园
+            </button>
+            <button class="landmark-button" type="button" data-place="summer" aria-pressed="false">
+              颐和园
+            </button>
+            <button class="landmark-button" type="button" data-place="shichahai" aria-pressed="false">
+              什刹海
+            </button>
+          </aside>
+
+          <article class="landmark-panel" aria-live="polite">
+            <div class="landmark-image">
+              <img id="place-image" alt="故宫博物院景观" />
+            </div>
+            <div class="landmark-content">
+              <p class="place-kicker" id="place-kicker">Imperial Palace</p>
+              <h3 id="place-title">故宫博物院</h3>
+              <p id="place-desc"></p>
+              <dl class="place-facts">
+                <div>
+                  <dt>气质</dt>
+                  <dd id="place-mood"></dd>
+                </div>
+                <div>
+                  <dt>时间</dt>
+                  <dd id="place-time"></dd>
+                </div>
+                <div>
+                  <dt>适合</dt>
+                  <dd id="place-fit"></dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="route-section" id="route" aria-labelledby="route-title">
+        <div class="route-copy">
+          <p class="eyebrow">Curated Route</p>
+          <h2 id="route-title">一条舒服的北京线</h2>
+          <p>
+            上午从天坛开始，顺着中轴线进入故宫；傍晚登景山看宫城屋脊，夜里把脚步放慢到什刹海。第二天留给长城，第三天交给颐和园。
+          </p>
+        </div>
+        <ol class="route-list" aria-label="三日路线">
+          <li>
+            <span>Day 1</span>
+            <strong>天坛 · 故宫 · 景山 · 什刹海</strong>
+          </li>
+          <li>
+            <span>Day 2</span>
+            <strong>慕田峪长城 · 城市夜景</strong>
+          </li>
+          <li>
+            <span>Day 3</span>
+            <strong>颐和园 · 北京大学周边 · 胡同咖啡</strong>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Beijing Travel Background · 高级视觉旅游介绍页</p>
+      <p>
+        图片署名：
+        <a href="https://commons.wikimedia.org/wiki/File:Forbidden_City_-_view_from_Jingshan_(7879179658).jpg">Nikolaj Potanin</a>
+        <a href="https://commons.wikimedia.org/wiki/File:Forbidden_City,_Beijing.jpg">World3000</a>
+        <a href="https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_in_Beijing_(20572288804).jpg">Luca Casartelli</a>
+        <a href="https://commons.wikimedia.org/wiki/File:Temple_Of_Heaven.jpg">BIJAY BHANDARI</a>
+        <a href="https://commons.wikimedia.org/wiki/File:Summer_Palace,_Beijing,_China.jpg">Brian Jeffery Beggerly</a>
+        <a href="https://commons.wikimedia.org/wiki/File:Beijing_Shichahai.jpg">FANG Chen</a>
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
